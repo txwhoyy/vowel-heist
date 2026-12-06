@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vowel Heist — guess the word, spend your vowels</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <header id="masthead">
+    <div class="brand">💰 VOWEL HEIST</div>
+    <div class="tagline">The vowels were stolen. Buy them back, one coin at a time.</div>
+  </header>
+
+  <!-- HOW TO PLAY -->
+  <section id="screen-howto" class="screen">
+    <h1>THE VAULT IS OPEN.<br>THE VOWELS ARE GONE.</h1>
+    <p class="lede">Somebody stole every vowel from the words. You see only the
+      <b>consonant skeleton</b> — C_M_P_T_R. Rebuild the word by buying vowels
+      back from the vault and slotting them in.</p>
+    <div class="rules">
+      <div class="rule"><span class="rule-num">1</span><p><b>Read the skeleton.</b> Consonants are free. The blanks are where the vowels were stolen.</p></div>
+      <div class="rule"><span class="rule-num">2</span><p><b>Vowels cost coins.</b> A&nbsp;2, E&nbsp;2, I&nbsp;3, O&nbsp;3, U&nbsp;4. Click a blank, then click a vowel to buy it and place it.</p></div>
+      <div class="rule"><span class="rule-num">3</span><p><b>Wrong vowel, coins gone.</b> A bad placement eats your coins and leaves the blank empty. Spend wisely.</p></div>
+      <div class="rule"><span class="rule-num">4</span><p><b>Finish 10 heists.</b> Words get longer. Score = coins left + streak bonus + speed bonus.</p></div>
+    </div>
+    <div class="controls-box">
+      <b>CONTROLS</b>
+      <span>Mouse: click a blank, then click a vowel &nbsp;·&nbsp; Keyboard: ← → pick a blank, A E I O U buy &amp; place</span>
+      <span>H hint (8 coins) &nbsp;·&nbsp; Enter start / next word</span>
+    </div>
+    <button id="btn-start" class="big-btn">START THE HEIST ▶</button>
+    <p class="fine">10 rounds · no timer pressure, but fast fingers pay · a wrong guess costs coins, never a life</p>
+  </section>
+
+  <!-- ROUND IN PROGRESS -->
+  <section id="screen-round" class="screen" hidden>
+    <div class="hud">
+      <div class="hud-item"><span class="hud-label">ROUND</span><span id="hud-round" class="hud-value">1 / 10</span></div>
+      <div class="hud-item"><span class="hud-label">COINS</span><span id="hud-coins" class="hud-value coins">🪙 100</span></div>
+      <div class="hud-item"><span class="hud-label">STREAK</span><span id="hud-streak" class="hud-value">🔥 0</span></div>
+      <div class="hud-item"><span class="hud-label">TIME</span><span id="hud-time" class="hud-value">0:00</span></div>
+      <div class="hud-item"><span class="hud-label">SCORE</span><span id="hud-score" class="hud-value">0</span></div>
+    </div>
+    <div id="clue" class="clue"></div>
+    <div id="skeleton" class="skeleton" aria-label="word skeleton"></div>
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+    <div class="vault-label">THE VOWEL VAULT — vowels are currency, not free guesses</div>
+    <div id="vault" class="vault"></div>
+    <div class="round-actions">
+      <button id="btn-hint" class="action-btn">💡 HINT — reveal a vowel (8 coins)</button>
+      <button id="btn-giveup" class="action-btn ghost">Give up this word</button>
+    </div>
+    <div id="round-result" class="round-result" hidden></div>
+  </section>
+
+  <!-- END OF GAME -->
+  <section id="screen-end" class="screen" hidden>
+    <h1 id="end-title">HEIST COMPLETE!</h1>
+    <p id="end-subtitle" class="lede"></p>
+    <div id="breakdown" class="breakdown"></div>
+    <div id="words-recap" class="words-recap"></div>
+    <button id="btn-again" class="big-btn">PLAY AGAIN ↻</button>
+  </section>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
