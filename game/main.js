@@ -27,6 +27,7 @@ if (shot === 'round') {
   st.selected = 2;
   st.round = 6;
   st.roundSeconds = 23;
+  st.roundStart = Date.now() - 23000; // keep the HUD timer showing 0:23
   document.getElementById('clue').textContent = `“${st.clue}”`;
   document.getElementById('feedback').textContent = '✗ E does not belong there — 2 coins lost!';
   document.getElementById('feedback').className = 'feedback bad';
