@@ -5,9 +5,11 @@
 # Vowel Heist — guess the word, spend your vowels
 
 Somebody stole every vowel from the words. You see only the consonant skeleton —
-C_M_P_T_R — and a vault of vowels that **cost coins to spend**. Buy vowels, slot
-them in, and rebuild the word before your purse runs dry. A wrong placement eats
-your coins and leaves the blank empty, so every guess is a gamble.
+C_M_P_T_R — and a vault of vowels that **cost coins to spend**. Buy a vowel back,
+slot it in, and rebuild the word before your purse runs dry. The twist is the
+economy: vowels are the currency and the clue at once, so a cheap A is a safe
+bet while a pricey U is a gamble — and a wrong placement eats your coins and
+leaves the blank empty, so every guess risks the purse.
 
 ## How to play
 
